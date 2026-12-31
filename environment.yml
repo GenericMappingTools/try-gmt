@@ -3,13 +3,13 @@ channels:
   - conda-forge
   - nodefaults
 dependencies:
-  - python=3.14
+  - python=3.15
   - gmt=6.7.0
-  - pygmt=0.19.0
+  - pygmt=0.20.0
   - jupyterlab=4.4.9
   - jupyter-offlinenotebook=0.3.2
   # Optional dependencies
-  - geopandas=1.1.4
+  - geopandas=1.2.1
   # Temporary pin libsqlite to workaround `undefined symbol: sqlite3_total_changes64`
   # https://github.com/GenericMappingTools/try-gmt/pull/63
   - libsqlite=3.50.4
