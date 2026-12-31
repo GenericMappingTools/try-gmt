@@ -19,9 +19,9 @@ Run it online by clicking on one of the badges below:
 - **GMT**: 6.7.0
 - **Julia**: 1.10
 - **GMT.jl**: 1.x
-- **Python**: 3.14
-- **PyGMT**: 0.19.0
-- **Geopandas**: 1.1.4
+- **Python**: 3.15
+- **PyGMT**: 0.20.0
+- **Geopandas**: 1.2.1
 
 ## Reference
 
