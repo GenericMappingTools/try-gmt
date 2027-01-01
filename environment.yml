@@ -6,7 +6,7 @@ dependencies:
   - python=3.14
   - gmt=6.7.0
   - pygmt=0.20.0
-  - jupyterlab=4.4.9
-  - jupyter-offlinenotebook=0.3.2
+  - jupyterlab
+  - jupyter-offlinenotebook
   # Optional dependencies
-  - geopandas=1.2.1
+  - geopandas
